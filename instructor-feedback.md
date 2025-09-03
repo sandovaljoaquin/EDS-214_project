@@ -25,15 +25,16 @@ Was running into issues resolving mine. Have not successfully resolved a merge c
 
 [M] **The analysis produces the expected output**
 
-[NY] **Data import/cleaning is handled in its own script(s)**
+[M] **Data import/cleaning is handled in its own script(s)**
 
 - You do this in separate scripts, but then you repeat it in paper.qmd
+- Looks great now!
 
 ## Organize
 
-[Y] Raw data is contained in its own folder
+[M] Raw data is contained in its own folder
 
-[NY] Intermediate outputs are created and saved to a separate folder from raw data
+[M] Intermediate outputs are created and saved to a separate folder from raw data
 
 - See **Data import/cleaning is handled in its own script(s)**
 
@@ -41,13 +42,15 @@ Was running into issues resolving mine. Have not successfully resolved a merge c
 
 ## Document
 
-[NY] The repo has a README that explains where to find (1) data, (2) analysis script, (3) supporting code, and (4) outputs
+[M] The repo has a README that explains where to find (1) data, (2) analysis script, (3) supporting code, and (4) outputs
 
 - No README?
+- Great job!
 
-[NY] **The README includes a flowchart and text explaining how the analysis works**
+[M] **The README includes a flowchart and text explaining how the analysis works**
 
 - No README?
+- Looks good
 
 [M] **The code is appropriately commented**
 
@@ -57,9 +60,10 @@ Was running into issues resolving mine. Have not successfully resolved a merge c
 
 After cloning the repo on Workbench:
 
-[NY] Running the environment initialization script installs all required packages
+[M] Running the environment initialization script installs all required packages
 
 - I don't see a script that initializes Workbench (i.e., installs packages)
+- environment.R does the trick
 
 [M] The analysis script runs without errors
 
